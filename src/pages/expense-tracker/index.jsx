@@ -52,7 +52,7 @@ export const ExpenseTracker = () => {
     <>
       <div className="expense-tracker">
         <div className="header">
-          <h1>Expense Tracker</h1>
+          <h1> <img className ="Rupee-image" src="../public/Svg/currency-rupee.svg"></img>Expense Tracker</h1>
           <div className="user-info">
             <span>Welcome, {name}</span>
             <button className="sign-out-button" onClick={signUserOut}>
